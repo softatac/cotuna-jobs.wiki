@@ -15,15 +15,19 @@
 - editare
 - activare/dezactivare
 - adaugă/ștergere membrii
-    <span style="color:blue">Un cont per echipa, sau echipa cu mai multi useri?</span>
-    <span style="color:blue">FieldUser, poate apartine de mai multe echipe?</span>
+```diff
+- Un cont per echipa, sau echipa cu mai multi useri?
+- FieldUser, poate apartine de mai multe echipe?
+```
 
 
 ### Management job-uri
 #### Creare & asignare
 - încărcare DICT, + Fiche APPUI
 - introduce date de pe DICT
-    <span style="color:blue">Ce date de pe [DICT, Fiche APPUI] trebuie importate?</span>
+```diff
+- Ce date de pe [DICT, Fiche APPUI] trebuie importate?
+```
     - tipul documentului: DT, DICT, DT/DICT
     - destinatar(7): Denumire, Serviciu, Numar document, Adresa, Comuna, Cod Postal, Tara
     - consultant(8): nr consultanta, referinta exploatantului, nr afair, Nume/Prenume, data receptie, Comuna, Adresa
@@ -41,15 +45,21 @@
 - Alegere ziua în care se va efectua lucrarea
 - Alege tipul de job
 - Aleg echipa caruia sa-i asigneze task-ul: dropdown select
-    <span style="color:blue">Job-urile se pot asgina si unei singure persoane sau doar echipei?</span>
+```diff
+- Job-urile se pot asgina si unei singure persoane sau doar echipei?
+```
 
 #### Editare
 - poate modifica toate datele introduse mai sus?
-    <span style="color:blue">Ce date se pot modifica ulterior la un job?</span>
+```diff
+- Ce date se pot modifica ulterior la un job?
+```
 
 #### Listare/afișare
 - afișare lista cu toate job-urile, cu pagination si filtrare
-    <span style="color:blue">Dupa ce criterii poate filtra admin-ul job-urile? (status, data, numar, echipa)</span>
+```diff
+- Dupa ce criterii poate filtra admin-ul job-urile? (status, data, numar, echipa)
+```
 - afisarea unui singur job:
     - datele de intrare + locatie
     - documentele incarcate
@@ -58,9 +68,13 @@
     - exportare job finalizat: 4 documente excel:
         - Recap poteaus
         - FICHE DE SUIVI D'APPUI AERIEN
-            <span style="color:blue">la FICHE DE SUIVI D'APPUI AERIEN, in detaliu, ce campuri se vor completa din aplicatie, si cu ce date</span>
+```diff
+- la FICHE DE SUIVI D'APPUI AERIEN, in detaliu, ce campuri se vor completa din aplicatie, si cu ce date
+```
         - Poteaux PMxxxx
-            <span style="color:blue">la Poteaux PMxxxx, cum trebuie completat, de unde se iau aceste date?</span>
+```diff
+- la Poteaux PMxxxx, cum trebuie completat, de unde se iau aceste date?
+```
         - GESPOT
             
 #### Ștergere
@@ -68,29 +82,41 @@
 
 
 ## FieldUser
-<span style="color:blue">FieldUser poate să-și schimbe parola?</span>
-<span style="color:blue">Poate utilizatorul sa vada echipa pe mobil?</span>
+```diff
+- FieldUser poate să-și schimbe parola?
+- Poate utilizatorul sa vada echipa pe mobil?
+```
 ### Listă cu job-urile de astăzi
 - vede locația, numele, tipul de job/stâlp
-    <span style="color:blue">în ce ordine se afișăează job-urile pe mobil? în ce ordine se execută?</span>
+```diff
+- în ce ordine se afișăează job-urile pe mobil? în ce ordine se execută?
+```
 - poate deschide job-ul
-    <span style="color:blue">Ce se întâmplă cu un job ce nu s-a efectuat în ziua alocată?</span>
-    <span style="color:blue">Se poate asigna un job pe mai multe zile?</span>
+```diff
+- Ce se întâmplă cu un job ce nu s-a efectuat în ziua alocată?
+- Se poate asigna un job pe mai multe zile?
+```
 
 ### Vizualizare job
 - poate vedea documentele încărcate, datele introduse
 - poate deschide Google/Apple Maps pentru direcții
-    <span style="color:blue">Pe mobil, se văd job-urile vechi?</span>
+```diff
+- Pe mobil, se văd job-urile vechi?
+```
 
 ### Efectuarea job-urilor
 - primește instrucțiuni despre efectuarea lui, în funcție de tip
 - încărcă 4 poze, specifice
 - introduce date despre job, pentru fisa GESPOT
-    <span style="color:blue">Ce date se introduc de pe mobil la un job?</span>
+```diff
+- Ce date se introduc de pe mobil la un job?
+```
 - marchează job-ul ca finalizat
 => se genereaza fisa GESPOT si ataseaza la Job
 => Notificare (pe Email) catre admin ca s-a finalizat job-ul, cu un link catre job
-    <span style="color:blue">Ce se intampla in cazul in care job-ul nu poate fi efectuat la fata locului?</span>
+```diff
+- Ce se intampla in cazul in care job-ul nu poate fi efectuat la fata locului?
+```
 
 
 ## Requests
